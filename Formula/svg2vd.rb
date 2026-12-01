@@ -1,40 +1,40 @@
 class Svg2vd < Formula
   desc "SVG → Android VectorDrawable XML converter — pure, no device, no Android SDK"
   homepage "https://github.com/YoannDev90/android-tools"
-  version "0.1.0"
+  version "1.0.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v0.1.0/svg2vd-aarch64-apple-darwin.tar.xz"
-      sha256 "639af1aea1ffab29bb17cd8a21b5aa48ce884649aff8806bf1d35683a1254319"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/svg2vd-aarch64-apple-darwin.tar.xz"
+      sha256 "9b052961343581b467a91e4bd601c3193e6a11e0f78fbd87f3f6a9d1e7a6b0ff"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v0.1.0/svg2vd-x86_64-apple-darwin.tar.xz"
-      sha256 "ecc0d69e6d826b023a1bb4d292266ad7a09e6d7b1c3d0b3c8605c89b20b68271"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/svg2vd-x86_64-apple-darwin.tar.xz"
+      sha256 "8090b4e782c7868ca68ea984ac349eca9f304045d572a92297d61845cc52fce9"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v0.1.0/svg2vd-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "b8206335bc03973a79ec48aa1ea1532114692dc985906e480c4ecc2e1c6a4f94"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/svg2vd-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "e35c833a7dfd479e7abef51199a877845af31ba581d926d23dac0221fa615315"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v0.1.0/svg2vd-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "ec114db23c8f1bc5aa28bad3363eb9a8d7b6902c447de3fdaf0c51df58a3e9bb"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/svg2vd-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "bd4963b748abeeb25de4a5bd76d8e7a82f819baa86416dd8ad85e77e50c0d8bd"
     end
   end
   license "MIT"
 
   BINARY_ALIASES = {
-    "aarch64-apple-darwin":               {},
-    "aarch64-unknown-linux-gnu":          {},
+    "aarch64-apple-darwin": {},
+    "aarch64-unknown-linux-gnu": {},
     "aarch64-unknown-linux-musl-dynamic": {},
-    "aarch64-unknown-linux-musl-static":  {},
-    "x86_64-apple-darwin":                {},
-    "x86_64-pc-windows-gnu":              {},
-    "x86_64-unknown-linux-gnu":           {},
-    "x86_64-unknown-linux-musl-dynamic":  {},
-    "x86_64-unknown-linux-musl-static":   {},
-  }.freeze
+    "aarch64-unknown-linux-musl-static": {},
+    "x86_64-apple-darwin": {},
+    "x86_64-pc-windows-gnu": {},
+    "x86_64-unknown-linux-gnu": {},
+    "x86_64-unknown-linux-musl-dynamic": {},
+    "x86_64-unknown-linux-musl-static": {}
+  }
 
   def target_triple
     cpu = Hardware::CPU.arm? ? "aarch64" : "x86_64"

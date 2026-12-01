@@ -1,40 +1,40 @@
 class Uitool < Formula
   desc "Practical Android UI driver — dump, find, tap, shot over adb"
   homepage "https://github.com/YoannDev90/android-tools"
-  version "0.1.0"
+  version "1.0.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v0.1.0/uitool-aarch64-apple-darwin.tar.xz"
-      sha256 "505954a5f74ba8a6eef94fa5909f820f69dbc94c4775033d28d3afb1b66e9101"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/uitool-aarch64-apple-darwin.tar.xz"
+      sha256 "bfcad71e2eb771d61c5ebcfd2aaa2f7780ed8cd680c40963335c9ad2de8a891b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v0.1.0/uitool-x86_64-apple-darwin.tar.xz"
-      sha256 "81977c46bee2214b8adf7abd2b3c643e9597b7957f254a4d816802549fefca57"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/uitool-x86_64-apple-darwin.tar.xz"
+      sha256 "49bd47008def76674bddac61460e53dae0db302025b138f6a0eafe55ec33bc2d"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v0.1.0/uitool-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "bafe69cb8a9f19b5d1befe0b610ec902ef8af36eb1737e5a53b0da95943bbfbf"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/uitool-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "7695047b3d08c141a02f3d424c273ca1de07b0766d0fb02f391cb7a7305ecb53"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v0.1.0/uitool-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "8f6ef9a9bbbd25d39f414e0435ede8938aac811b633ff2ce3f16530423ecf5b2"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/uitool-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "8b03146984ed885ca374774c04cbb987763ab666d32fdb2b7de380823e492bc9"
     end
   end
   license "MIT"
 
   BINARY_ALIASES = {
-    "aarch64-apple-darwin":               {},
-    "aarch64-unknown-linux-gnu":          {},
+    "aarch64-apple-darwin": {},
+    "aarch64-unknown-linux-gnu": {},
     "aarch64-unknown-linux-musl-dynamic": {},
-    "aarch64-unknown-linux-musl-static":  {},
-    "x86_64-apple-darwin":                {},
-    "x86_64-pc-windows-gnu":              {},
-    "x86_64-unknown-linux-gnu":           {},
-    "x86_64-unknown-linux-musl-dynamic":  {},
-    "x86_64-unknown-linux-musl-static":   {},
-  }.freeze
+    "aarch64-unknown-linux-musl-static": {},
+    "x86_64-apple-darwin": {},
+    "x86_64-pc-windows-gnu": {},
+    "x86_64-unknown-linux-gnu": {},
+    "x86_64-unknown-linux-musl-dynamic": {},
+    "x86_64-unknown-linux-musl-static": {}
+  }
 
   def target_triple
     cpu = Hardware::CPU.arm? ? "aarch64" : "x86_64"

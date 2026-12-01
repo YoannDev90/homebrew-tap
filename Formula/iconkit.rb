@@ -1,40 +1,40 @@
 class Iconkit < Formula
   desc "Material Symbols icon search and downloader — browse fonts.google.com/icons, fetch SVG or VectorDrawable"
   homepage "https://github.com/YoannDev90/android-tools"
-  version "0.1.0"
+  version "1.0.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v0.1.0/iconkit-aarch64-apple-darwin.tar.xz"
-      sha256 "62c9cc2fd382be0921bbb127b16c7759951a0769d8dec2e823c9f220cc9ee99d"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/iconkit-aarch64-apple-darwin.tar.xz"
+      sha256 "fe73fb8e43f88a84da6d68b025ad5ecd5c743817bc24553d8ee9239903e4adbc"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v0.1.0/iconkit-x86_64-apple-darwin.tar.xz"
-      sha256 "9004c046e6fe448ac5b99fb102d3676c13502f806091b2ddfe7b13e01982665b"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/iconkit-x86_64-apple-darwin.tar.xz"
+      sha256 "042e8d88a90808d28c63f72e1f145b7e9e28ff416531c00b30ce706722372e78"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v0.1.0/iconkit-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "fcf2b2bfc675b37551e836532e8d881d7f96f57c322ed693fea6b5d19476a236"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/iconkit-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "ba5fcab5d4d877331a2c3665863f40e7f365cdf9d8bbaf7582d0f4bcdf2a27e5"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v0.1.0/iconkit-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "2074545c914b853aa407a429cca944bfbac7d53b150f20660accd98752a36794"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/iconkit-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "3dcc3608614223215f05eb1ac691966ac4df332bdd5f34d9cc59f77182fc78a8"
     end
   end
   license "MIT"
 
   BINARY_ALIASES = {
-    "aarch64-apple-darwin":               {},
-    "aarch64-unknown-linux-gnu":          {},
+    "aarch64-apple-darwin": {},
+    "aarch64-unknown-linux-gnu": {},
     "aarch64-unknown-linux-musl-dynamic": {},
-    "aarch64-unknown-linux-musl-static":  {},
-    "x86_64-apple-darwin":                {},
-    "x86_64-pc-windows-gnu":              {},
-    "x86_64-unknown-linux-gnu":           {},
-    "x86_64-unknown-linux-musl-dynamic":  {},
-    "x86_64-unknown-linux-musl-static":   {},
-  }.freeze
+    "aarch64-unknown-linux-musl-static": {},
+    "x86_64-apple-darwin": {},
+    "x86_64-pc-windows-gnu": {},
+    "x86_64-unknown-linux-gnu": {},
+    "x86_64-unknown-linux-musl-dynamic": {},
+    "x86_64-unknown-linux-musl-static": {}
+  }
 
   def target_triple
     cpu = Hardware::CPU.arm? ? "aarch64" : "x86_64"

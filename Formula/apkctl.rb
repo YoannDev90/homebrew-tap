@@ -1,40 +1,40 @@
 class Apkctl < Formula
-  desc "App lifecycle over adb — clear data/cache, restart, kill, uninstall, deep links, one or every device"
+  desc "App lifecycle over adb — install APKs, grant permissions, clear data/cache, restart, kill, uninstall, deep links"
   homepage "https://github.com/YoannDev90/android-tools"
-  version "0.1.0"
+  version "1.0.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v0.1.0/apkctl-aarch64-apple-darwin.tar.xz"
-      sha256 "677723e41cdadcdacd2176566212f0f059aa8832d36b90452edbdeec06857d07"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/apkctl-aarch64-apple-darwin.tar.xz"
+      sha256 "8c6cd6724b49d832009e1680aa894555440f015b6294d1be33ac893434183140"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v0.1.0/apkctl-x86_64-apple-darwin.tar.xz"
-      sha256 "00e7483cdf9d9ea655a98407dc72e5720bbf333bbf02a158f2a790fb6be256c7"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/apkctl-x86_64-apple-darwin.tar.xz"
+      sha256 "82e68e6ebb62fb7d2dbdacbee63b15f6392901fa303bcee42bb531a7020e4eb0"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v0.1.0/apkctl-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "2089d5a94a23889ddb39dff6f0986864ddf26de9fd3f114914dd1c675139718e"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/apkctl-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "edfdaf15c382abca1804b1932cb4130628400c58ae53e45a225e97b0d00c1068"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v0.1.0/apkctl-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "a8a4d519b3e4e97d8ed9d11a1f113dfce2d25fe46c3564fc7870db004e057f69"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/apkctl-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "f95e28c601fd504ff31e24985337a7587f9b849357746f4fc9b3d4bf2907704f"
     end
   end
   license "MIT"
 
   BINARY_ALIASES = {
-    "aarch64-apple-darwin":               {},
-    "aarch64-unknown-linux-gnu":          {},
+    "aarch64-apple-darwin": {},
+    "aarch64-unknown-linux-gnu": {},
     "aarch64-unknown-linux-musl-dynamic": {},
-    "aarch64-unknown-linux-musl-static":  {},
-    "x86_64-apple-darwin":                {},
-    "x86_64-pc-windows-gnu":              {},
-    "x86_64-unknown-linux-gnu":           {},
-    "x86_64-unknown-linux-musl-dynamic":  {},
-    "x86_64-unknown-linux-musl-static":   {},
-  }.freeze
+    "aarch64-unknown-linux-musl-static": {},
+    "x86_64-apple-darwin": {},
+    "x86_64-pc-windows-gnu": {},
+    "x86_64-unknown-linux-gnu": {},
+    "x86_64-unknown-linux-musl-dynamic": {},
+    "x86_64-unknown-linux-musl-static": {}
+  }
 
   def target_triple
     cpu = Hardware::CPU.arm? ? "aarch64" : "x86_64"

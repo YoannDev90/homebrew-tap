@@ -1,40 +1,40 @@
 class Resclean < Formula
   desc "Dead res/ resource detector for Android projects — CI gate"
   homepage "https://github.com/YoannDev90/android-tools"
-  version "0.1.0"
+  version "1.0.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v0.1.0/resclean-aarch64-apple-darwin.tar.xz"
-      sha256 "77fb766e0e7ecbaed4f3e79ce97230b62fd685ab67f554863c70a6023af47384"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/resclean-aarch64-apple-darwin.tar.xz"
+      sha256 "b08a8ff8c47f863e2ea014e4fe289dd31584e48adcad73d6fbe18ac32c4626f3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v0.1.0/resclean-x86_64-apple-darwin.tar.xz"
-      sha256 "4eec97325b541629421217bf6e6b3b9d20801240b309fa460a95f93312494e4a"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/resclean-x86_64-apple-darwin.tar.xz"
+      sha256 "59635f23c3de4b3842e33fb3576b6bacc101a19bbb60cdcb29f712417cfe4200"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v0.1.0/resclean-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "c0e723d6fd248e89ade7f7bc1e49e9ee4a6a776ddc24f7ce3856e125974c1d49"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/resclean-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "caea2a47732edbd1eea4a4f322cf934516351bed402a26d82b192241e4ebd033"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v0.1.0/resclean-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "d891b0c974041671a134b90b398bf50de7a89c7e225257167143a2bc5c075a24"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/resclean-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "7090601fc91cdee6307c7c7b9def7b00fe52e29235c3d6dba4074b5dca740b49"
     end
   end
   license "MIT"
 
   BINARY_ALIASES = {
-    "aarch64-apple-darwin":               {},
-    "aarch64-unknown-linux-gnu":          {},
+    "aarch64-apple-darwin": {},
+    "aarch64-unknown-linux-gnu": {},
     "aarch64-unknown-linux-musl-dynamic": {},
-    "aarch64-unknown-linux-musl-static":  {},
-    "x86_64-apple-darwin":                {},
-    "x86_64-pc-windows-gnu":              {},
-    "x86_64-unknown-linux-gnu":           {},
-    "x86_64-unknown-linux-musl-dynamic":  {},
-    "x86_64-unknown-linux-musl-static":   {},
-  }.freeze
+    "aarch64-unknown-linux-musl-static": {},
+    "x86_64-apple-darwin": {},
+    "x86_64-pc-windows-gnu": {},
+    "x86_64-unknown-linux-gnu": {},
+    "x86_64-unknown-linux-musl-dynamic": {},
+    "x86_64-unknown-linux-musl-static": {}
+  }
 
   def target_triple
     cpu = Hardware::CPU.arm? ? "aarch64" : "x86_64"

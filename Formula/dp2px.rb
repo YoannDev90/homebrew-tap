@@ -1,40 +1,40 @@
 class Dp2px < Formula
   desc "px ↔ dp ↔ sp converter — offline, or against the device's real density"
   homepage "https://github.com/YoannDev90/android-tools"
-  version "0.1.0"
+  version "1.0.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v0.1.0/dp2px-aarch64-apple-darwin.tar.xz"
-      sha256 "1e404b0e397cb0700d0273d688913fe4d816268dedd0490fd40cae1bb88cbc2c"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/dp2px-aarch64-apple-darwin.tar.xz"
+      sha256 "70d865fd411dbaba01e9487ba3eedb1338ef3ae2d06309e875042d9c567bb581"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v0.1.0/dp2px-x86_64-apple-darwin.tar.xz"
-      sha256 "01ef59af659cfdd7329cf53f35a630e5f70b912679bd45920b740554287383a1"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/dp2px-x86_64-apple-darwin.tar.xz"
+      sha256 "440f9fb788e30fbffc09f6354f7d771ed107574433d2407595aa8a5799bde686"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v0.1.0/dp2px-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "73d26fb196809e1ac00305fe1bb77f64035a66a10d298fad8dc47c50ff085d4e"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/dp2px-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "1e1ff77449daac396ffeea734eec5324d8d6636fbcc8ef0df4990e27d510066d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v0.1.0/dp2px-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "2f1d4f0ee8c979b37d6ba380358751f6e50fdf3001ffc9ef27ed5edb86cb20e7"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/dp2px-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "555bbec8513dd185b9bcbf131df09879755b4efd4a348645d4cc95383a6e760e"
     end
   end
   license "MIT"
 
   BINARY_ALIASES = {
-    "aarch64-apple-darwin":               {},
-    "aarch64-unknown-linux-gnu":          {},
+    "aarch64-apple-darwin": {},
+    "aarch64-unknown-linux-gnu": {},
     "aarch64-unknown-linux-musl-dynamic": {},
-    "aarch64-unknown-linux-musl-static":  {},
-    "x86_64-apple-darwin":                {},
-    "x86_64-pc-windows-gnu":              {},
-    "x86_64-unknown-linux-gnu":           {},
-    "x86_64-unknown-linux-musl-dynamic":  {},
-    "x86_64-unknown-linux-musl-static":   {},
-  }.freeze
+    "aarch64-unknown-linux-musl-static": {},
+    "x86_64-apple-darwin": {},
+    "x86_64-pc-windows-gnu": {},
+    "x86_64-unknown-linux-gnu": {},
+    "x86_64-unknown-linux-musl-dynamic": {},
+    "x86_64-unknown-linux-musl-static": {}
+  }
 
   def target_triple
     cpu = Hardware::CPU.arm? ? "aarch64" : "x86_64"

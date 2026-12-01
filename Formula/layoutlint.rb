@@ -1,40 +1,40 @@
 class Layoutlint < Formula
   desc "UI hierarchy lint — touch targets, overlap, labels, from a uiautomator dump"
   homepage "https://github.com/YoannDev90/android-tools"
-  version "0.1.0"
+  version "1.0.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v0.1.0/layoutlint-aarch64-apple-darwin.tar.xz"
-      sha256 "34ce6cc55068269de2fc843fb4e8a0846dc7d55e17f547309fe2bfdda65a7faa"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/layoutlint-aarch64-apple-darwin.tar.xz"
+      sha256 "a0b9801241e2096774663677450e6f53c0f3445e14294f175ba265ddac907abb"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v0.1.0/layoutlint-x86_64-apple-darwin.tar.xz"
-      sha256 "59b539e649782605f968fed74dc3018a8ccdb4b77a63c84b8b513649848991fc"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/layoutlint-x86_64-apple-darwin.tar.xz"
+      sha256 "860cb5e614f56d9713891e9ad4bd228bb6cbfc8e046175ecf1c59f4292c8d768"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v0.1.0/layoutlint-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "90dc9955b894c0baba38c4e40fbe58607894ce4f63cc57fbf24c6e2d038605f5"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/layoutlint-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "b8cc4e19bc5cf53fb7a5cde63bf6ed919217b97182684cbe1b51adfffa7d7f83"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v0.1.0/layoutlint-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "3d42d7581caa949db5bf58ddb1c27954423493d8b6794d40c2b3e236bf779ec7"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/layoutlint-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "16400a66e3f3ce32e58810140d8f3874a3c2985c2d67e0b78f7a6c641755210f"
     end
   end
   license "MIT"
 
   BINARY_ALIASES = {
-    "aarch64-apple-darwin":               {},
-    "aarch64-unknown-linux-gnu":          {},
+    "aarch64-apple-darwin": {},
+    "aarch64-unknown-linux-gnu": {},
     "aarch64-unknown-linux-musl-dynamic": {},
-    "aarch64-unknown-linux-musl-static":  {},
-    "x86_64-apple-darwin":                {},
-    "x86_64-pc-windows-gnu":              {},
-    "x86_64-unknown-linux-gnu":           {},
-    "x86_64-unknown-linux-musl-dynamic":  {},
-    "x86_64-unknown-linux-musl-static":   {},
-  }.freeze
+    "aarch64-unknown-linux-musl-static": {},
+    "x86_64-apple-darwin": {},
+    "x86_64-pc-windows-gnu": {},
+    "x86_64-unknown-linux-gnu": {},
+    "x86_64-unknown-linux-musl-dynamic": {},
+    "x86_64-unknown-linux-musl-static": {}
+  }
 
   def target_triple
     cpu = Hardware::CPU.arm? ? "aarch64" : "x86_64"
