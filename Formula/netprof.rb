@@ -1,25 +1,25 @@
 class Netprof < Formula
   desc "Sample per-interface network throughput on the connected Android device"
   homepage "https://github.com/YoannDev90/android-tools"
-  version "1.0.0"
+  version "1.0.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/netprof-aarch64-apple-darwin.tar.xz"
-      sha256 "27f764ffad7c12a4777cd818d64cb0de5ad2ba4d3a101c76c0c6ff1c8d247de6"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/netprof-aarch64-apple-darwin.tar.xz"
+      sha256 "45f364ce9b50a606dd6e8454a54e5f8cd28d4f0a8accb4b4eeb4c690222e9bdc"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/netprof-x86_64-apple-darwin.tar.xz"
-      sha256 "41af948be4b5c54cb9e1fd9e600768c24d0a2f79717dbfd7c091192530142fa1"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/netprof-x86_64-apple-darwin.tar.xz"
+      sha256 "160032ad76a37238d6e10274f09c794a08a7a4964361847c8c6925c68b42d702"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/netprof-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "f52029d2d9f4736d9a2f5b93126188288687d2a28e67212ccdcd6e8cf11d39ae"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/netprof-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "f3d902c8963bd246ccc2832d2b395447142e07d60c9ceff5ee69909e6ef8369f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/netprof-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "fe78ffbcb8d3137ce43cf35a25cc084625135107be96e469c0d6cf84700558ea"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/netprof-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "acde5eb0d3e68cfca08a69c04d047b5c6d125b29bc760e93e9423b81bdba5d37"
     end
   end
   license "MIT"

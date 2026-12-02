@@ -1,25 +1,25 @@
 class Iconkit < Formula
   desc "Material Symbols icon search and downloader — browse fonts.google.com/icons, fetch SVG or VectorDrawable"
   homepage "https://github.com/YoannDev90/android-tools"
-  version "1.0.0"
+  version "1.0.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/iconkit-aarch64-apple-darwin.tar.xz"
-      sha256 "fe73fb8e43f88a84da6d68b025ad5ecd5c743817bc24553d8ee9239903e4adbc"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/iconkit-aarch64-apple-darwin.tar.xz"
+      sha256 "5a4b370e49dc2e22ebd452a5293b2dfc4bd656b7f5807657dbbe5619ff98b8c6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/iconkit-x86_64-apple-darwin.tar.xz"
-      sha256 "042e8d88a90808d28c63f72e1f145b7e9e28ff416531c00b30ce706722372e78"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/iconkit-x86_64-apple-darwin.tar.xz"
+      sha256 "3990e3a47111dff34f3aa8750cea76d11024b0db6a553d5737809fb3f9c87895"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/iconkit-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "ba5fcab5d4d877331a2c3665863f40e7f365cdf9d8bbaf7582d0f4bcdf2a27e5"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/iconkit-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "f933c9aaf0873ad2bacddaa9e3e0fcd904f8a3ea0e5a13f2f0c4cad7f576b79f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/iconkit-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "3dcc3608614223215f05eb1ac691966ac4df332bdd5f34d9cc59f77182fc78a8"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/iconkit-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "222a8121a14758218e0a617e8fab5479d753bf1469a19577a01aa53c50205b2b"
     end
   end
   license "MIT"

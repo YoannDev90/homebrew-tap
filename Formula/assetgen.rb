@@ -1,25 +1,25 @@
 class Assetgen < Formula
   desc "Android density asset generator — launcher, notification, adaptive, 9-patch, debug badges from one source PNG"
   homepage "https://github.com/YoannDev90/android-tools"
-  version "1.0.0"
+  version "1.0.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/assetgen-aarch64-apple-darwin.tar.xz"
-      sha256 "8cc4929abf5c706afa9d45fdfde431341a82043be9b2f9e7e605fbb9ffc946e0"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/assetgen-aarch64-apple-darwin.tar.xz"
+      sha256 "6d7b408af29fd0ee2c77adf9ed8b1362724d3f44882cce2200a9ee8e6245cd47"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/assetgen-x86_64-apple-darwin.tar.xz"
-      sha256 "3eee4d9ef2be96ea731024a550c2b96a60d7055d8a092adac3ab8a665021a771"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/assetgen-x86_64-apple-darwin.tar.xz"
+      sha256 "0d5b83d678c1abae066c53dfcd494af495fdb245ec820aca88a4ea298a1bef3e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/assetgen-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "b61a11b7f9971c5829fdba787c58684f2bf07848a6b6948735c574982917b8b6"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/assetgen-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "b4234fa5cc32dc7dd41ee289e9672bc24fcb852f09ab04828c2b4f56e4e79381"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/assetgen-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "17d441aad8cce8f6c6b4ad36ea142f051911e0ed3b532af75f115d7316f41ce6"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/assetgen-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "d021a00444574d3b15a8aaa506861dee814b9a8a99e4311d0c15116ada8fdabb"
     end
   end
   license "MIT"

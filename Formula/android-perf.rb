@@ -1,25 +1,25 @@
 class AndroidPerf < Formula
   desc "App performance over adb — perf samples live CPU/RAM/battery/FPS and benchmarks cold/warm starts"
   homepage "https://github.com/YoannDev90/android-tools"
-  version "1.0.0"
+  version "1.0.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/android-perf-aarch64-apple-darwin.tar.xz"
-      sha256 "01102fd001315039e7eaa652aad65e16014eace0c99a9df47495cf3473be44e8"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/android-perf-aarch64-apple-darwin.tar.xz"
+      sha256 "57763e04ec1c17ca088f7fa2d0e57fa4fac9a56b6ef7c06ae9fe848af60fb71f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/android-perf-x86_64-apple-darwin.tar.xz"
-      sha256 "44012779275b084d28ca7089be903e296638fb661761cf71495608014882ecaf"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/android-perf-x86_64-apple-darwin.tar.xz"
+      sha256 "1381139fc5f1787a06c6d111259934602c4040e35e274345d84ef33cdb7b4da8"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/android-perf-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "dc47f883f0ecfc78d0af95ad9d79e6e8b96bda3607ff5dc52bf6f2f6609b570b"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/android-perf-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "96d0088bc70e4ae2940cea6cc728c8e16d7a170573ee789d6375edfe7a6026dc"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/android-perf-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "3f55b2b11fccb629382145716a412c86d1593b8e1c163cdc06716d6fb05add98"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/android-perf-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "93832df04d6f448ee2924bc5dd79d742b3738866e5b3d14696198dde8fde8806"
     end
   end
   license "MIT"

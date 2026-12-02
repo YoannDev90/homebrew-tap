@@ -1,25 +1,25 @@
 class Resclean < Formula
   desc "Dead res/ resource detector for Android projects — CI gate"
   homepage "https://github.com/YoannDev90/android-tools"
-  version "1.0.0"
+  version "1.0.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/resclean-aarch64-apple-darwin.tar.xz"
-      sha256 "b08a8ff8c47f863e2ea014e4fe289dd31584e48adcad73d6fbe18ac32c4626f3"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/resclean-aarch64-apple-darwin.tar.xz"
+      sha256 "60d1b3f0da9e1e043cff656e989a3c90d5f89639265fc0d20a9b2346b0efbedb"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/resclean-x86_64-apple-darwin.tar.xz"
-      sha256 "59635f23c3de4b3842e33fb3576b6bacc101a19bbb60cdcb29f712417cfe4200"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/resclean-x86_64-apple-darwin.tar.xz"
+      sha256 "4268df9d4971eebfd7c2fcce7d3778e37ea5e7322f51b242c746f0260284eaf8"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/resclean-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "caea2a47732edbd1eea4a4f322cf934516351bed402a26d82b192241e4ebd033"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/resclean-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "aec1423f7fe347873a0ae1557ab126afbcdb4511f141f69b66a9c3464cf403a4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/resclean-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "7090601fc91cdee6307c7c7b9def7b00fe52e29235c3d6dba4074b5dca740b49"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/resclean-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "b095417cc48a36d3cb917f6f3180238e2302b403fdee76367ea7a51163e87f6f"
     end
   end
   license "MIT"

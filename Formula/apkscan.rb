@@ -1,25 +1,25 @@
 class Apkscan < Formula
   desc "Static APK audit — manifest, permissions, components and size without a device"
   homepage "https://github.com/YoannDev90/android-tools"
-  version "1.0.0"
+  version "1.0.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/apkscan-aarch64-apple-darwin.tar.xz"
-      sha256 "ab9e778980daf1ec99db3d04ecf903042e7b0f2f5bbff103cda9b79f05cb112d"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/apkscan-aarch64-apple-darwin.tar.xz"
+      sha256 "b475bdc91e07e3bfe157231cc7b5ef8232be0131a13cbf01e418dce460a19e4a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/apkscan-x86_64-apple-darwin.tar.xz"
-      sha256 "290c5931cbf530e707c8ac5c6862713b4045c7d0a9fc880bc9aaa1af6aa9f648"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/apkscan-x86_64-apple-darwin.tar.xz"
+      sha256 "b2964237c4c038f000611838d5805115a3a0e9aba723e09c9e6c24e692ac3bc7"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/apkscan-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "603e095f668a266811f9a0268897e7d667759db4832c6d58c7a4e3e6454f885f"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/apkscan-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "928b36d4d93c7fa695f63608bdad89d58310a4ce6ac139860c5119b34d4c196d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/apkscan-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "44b2bc2261ecea3479bb1727f333ea693d0fc8831c377134ef06c71f0c67947e"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/apkscan-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "05bdf5fd1b09e555ea98193cf575d8b34412fbd355a06af4a1395ed96336605f"
     end
   end
   license "MIT"

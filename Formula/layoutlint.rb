@@ -1,25 +1,25 @@
 class Layoutlint < Formula
   desc "UI hierarchy lint — touch targets, overlap, labels, from a uiautomator dump"
   homepage "https://github.com/YoannDev90/android-tools"
-  version "1.0.0"
+  version "1.0.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/layoutlint-aarch64-apple-darwin.tar.xz"
-      sha256 "a0b9801241e2096774663677450e6f53c0f3445e14294f175ba265ddac907abb"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/layoutlint-aarch64-apple-darwin.tar.xz"
+      sha256 "bb58f4a5806f129df98671accce1aaede89cb883a0eb26eb307feb5962a3c65b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/layoutlint-x86_64-apple-darwin.tar.xz"
-      sha256 "860cb5e614f56d9713891e9ad4bd228bb6cbfc8e046175ecf1c59f4292c8d768"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/layoutlint-x86_64-apple-darwin.tar.xz"
+      sha256 "bb59c5ea5038cdea1a37fc2136f267f6581abe06b58435206111b02e89a973df"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/layoutlint-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "b8cc4e19bc5cf53fb7a5cde63bf6ed919217b97182684cbe1b51adfffa7d7f83"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/layoutlint-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "9f50c29d83cdb40ef68327e8f18c2d7185e315377494135b2aadc2468981d0bf"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/layoutlint-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "16400a66e3f3ce32e58810140d8f3874a3c2985c2d67e0b78f7a6c641755210f"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/layoutlint-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "38f4d707b16de2f02bb77728a98a2a05e7d5216255aa878aad94e8d5542abc31"
     end
   end
   license "MIT"

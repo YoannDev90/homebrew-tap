@@ -1,25 +1,25 @@
 class Scenediff < Formula
   desc "Visual regression diff of two screenshots, files or device captures"
   homepage "https://github.com/YoannDev90/android-tools"
-  version "1.0.0"
+  version "1.0.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/scenediff-aarch64-apple-darwin.tar.xz"
-      sha256 "2855e512b94032037dcd460c01b538abb2de2ad23c247dd8dccfdf90b10aee50"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/scenediff-aarch64-apple-darwin.tar.xz"
+      sha256 "2c149a9be22ca027d1affab7a6e31ccd63c5bcc00a73c8c2bdfef5aee007bd7c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/scenediff-x86_64-apple-darwin.tar.xz"
-      sha256 "1da6f4f16225747f02e1d05c88d785601c751f280b4a5333cc46404df98fb49e"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/scenediff-x86_64-apple-darwin.tar.xz"
+      sha256 "641b6c77bc170e71d94d72aa4bbe8011d11fd770d023b240a7ebe084270da42a"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/scenediff-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "8943faf62f6c4e87b709861ddb9131c49a07a5695bbfdfa8f847319444a2fa24"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/scenediff-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "4f28abc3d5492d68d679d92baf5d2f3bcdf65d2af8a6d40949b38aebe6a82590"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/scenediff-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "4676174dfb98b0f66304aa8c8d91a10eee16a24265a5a7dfef7c987dc053dee9"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/scenediff-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "77af85a1c6ab1c3c065fa76be9d32d9e7eb465f0f08cdf22f7fb9e4af0095fe2"
     end
   end
   license "MIT"

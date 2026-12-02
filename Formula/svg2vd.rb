@@ -1,25 +1,25 @@
 class Svg2vd < Formula
   desc "SVG → Android VectorDrawable XML converter — pure, no device, no Android SDK"
   homepage "https://github.com/YoannDev90/android-tools"
-  version "1.0.0"
+  version "1.0.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/svg2vd-aarch64-apple-darwin.tar.xz"
-      sha256 "9b052961343581b467a91e4bd601c3193e6a11e0f78fbd87f3f6a9d1e7a6b0ff"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/svg2vd-aarch64-apple-darwin.tar.xz"
+      sha256 "04665077978c02d629f9e6707f946fba3558ff7f3be5357693e7ba920af8dae3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/svg2vd-x86_64-apple-darwin.tar.xz"
-      sha256 "8090b4e782c7868ca68ea984ac349eca9f304045d572a92297d61845cc52fce9"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/svg2vd-x86_64-apple-darwin.tar.xz"
+      sha256 "bc7f6ca4e837cf198cc2e47dec2a7d12c59118e36d4d7ed1139be8417488c706"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/svg2vd-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "e35c833a7dfd479e7abef51199a877845af31ba581d926d23dac0221fa615315"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/svg2vd-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "a53b81c79f51d66ef451cbdbee0dbef942463ba529c7074fc4f81bf485c6f34c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/svg2vd-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "bd4963b748abeeb25de4a5bd76d8e7a82f819baa86416dd8ad85e77e50c0d8bd"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/svg2vd-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "9dc1ae43c9e0853ca29d0305e8e6084210b57af255e48e6a4ba145e89a563cb1"
     end
   end
   license "MIT"

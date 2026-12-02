@@ -1,25 +1,25 @@
 class Devstate < Formula
   desc "Snapshot a connected Android device — build, battery, memory, storage, screen and foreground app"
   homepage "https://github.com/YoannDev90/android-tools"
-  version "1.0.0"
+  version "1.0.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/devstate-aarch64-apple-darwin.tar.xz"
-      sha256 "50bae8918175ecd0169099ca89dcf6936942118692c5603942f1eb9b9c4805a0"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/devstate-aarch64-apple-darwin.tar.xz"
+      sha256 "e23f6af263c579697f1bc10e42760efbddd42274c65c5e58aad7eb5811bc18e7"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/devstate-x86_64-apple-darwin.tar.xz"
-      sha256 "78211e31c052504c9beb88db96222027d5880ba3be7771dd6c01119efb9749d2"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/devstate-x86_64-apple-darwin.tar.xz"
+      sha256 "9cdcebeae568e97102d3d0a7cba8766cdad50e3da3026eb569b5f9900d1c3652"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/devstate-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "19730adca09000110257543cf78eba93d0a0d2e9f8df4c085d6a77ce08c1619f"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/devstate-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "0b0ef60912b3c1340ce99af0c8369b805ef50ef6ba855b67d60eb9353805308b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/devstate-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "a8fc623694a239e0bfd835b69eebd7e63e331e8d92ecb1c7654c3f56a1d477d2"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/devstate-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "0e07dfe245522b62f5c7319c11f47a12ba1d7ad813b153fea4930629a43b8ab0"
     end
   end
   license "MIT"

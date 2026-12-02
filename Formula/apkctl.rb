@@ -1,25 +1,25 @@
 class Apkctl < Formula
   desc "App lifecycle over adb — install APKs, grant permissions, clear data/cache, restart, kill, uninstall, deep links"
   homepage "https://github.com/YoannDev90/android-tools"
-  version "1.0.0"
+  version "1.0.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/apkctl-aarch64-apple-darwin.tar.xz"
-      sha256 "8c6cd6724b49d832009e1680aa894555440f015b6294d1be33ac893434183140"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/apkctl-aarch64-apple-darwin.tar.xz"
+      sha256 "b7a9ca9dff6ca9de403534dcc3a6546870fa78c6eaec9bd91d217077b183edcb"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/apkctl-x86_64-apple-darwin.tar.xz"
-      sha256 "82e68e6ebb62fb7d2dbdacbee63b15f6392901fa303bcee42bb531a7020e4eb0"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/apkctl-x86_64-apple-darwin.tar.xz"
+      sha256 "c37bf0ec63811d4ed166596c97371c80af87f2ca764b647eb035f0db291433d6"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/apkctl-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "edfdaf15c382abca1804b1932cb4130628400c58ae53e45a225e97b0d00c1068"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/apkctl-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "7ee969dea0005a4886b0a392f12e19ee3019c8f575923c261024147800179003"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.0/apkctl-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "f95e28c601fd504ff31e24985337a7587f9b849357746f4fc9b3d4bf2907704f"
+      url "https://github.com/YoannDev90/android-tools/releases/download/v1.0.1/apkctl-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "599c2ff00b4dc2baefb16600aae368502697d8f77c7d5ed7c23f0d7836cd6ade"
     end
   end
   license "MIT"
